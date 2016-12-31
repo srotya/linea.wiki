@@ -3,6 +3,15 @@ Linea is a framework for embedded Stream processing capabilities and provides an
 * Topologies are hard wired (at the moment)
 * Bolts support only 1 type of Routing
 
+Get the dependency: (check the latest version of releases)
+```
+<dependency>
+    <groupId>com.srotya</groupId>
+    <artifactId>linea</artifactId>
+    <version>0.0.x</version>
+</dependency>
+```
+
 _Note: Linea is written in Java however can be used from other JVM languages as well using the Java classes._
 
 ### Components
