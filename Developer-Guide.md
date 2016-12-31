@@ -3,7 +3,7 @@ Linea is a framework for embedded Stream processing capabilities and provides an
 * Topologies are hard wired (at the moment)
 * Bolts support only 1 type of Routing
 
-Get the dependency: (check the latest version of releases)
+Get the dependency: (check the latest version from releases)
 ```
 <dependency>
     <groupId>com.srotya</groupId>
