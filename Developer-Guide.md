@@ -12,6 +12,8 @@ Get the dependency: (check the latest version from releases)
 </dependency>
 ```
 
+Working example: https://github.com/srotya/linea/tree/master/src/main/java/com/srotya/linea/example
+
 _Note: Linea is written in Java however can be used from other JVM languages as well using the Java classes._
 
 ### Components
