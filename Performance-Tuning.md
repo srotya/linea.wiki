@@ -36,6 +36,7 @@ Software: Java 8 u111, 4GB Heap / worker
 ````
 ## References
 Here are a few useful references in further understanding multi-threading in Java:
+
 ```LMAX Disruptor```: https://lmax-exchange.github.io/disruptor/files/Disruptor-1.0.pdf
 
 
