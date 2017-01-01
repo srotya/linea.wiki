@@ -43,4 +43,4 @@ Linea is a framework, it's not an end-product in itself i.e. you can't run a Lin
 Here's the Developer Guide: https://github.com/srotya/linea/wiki/Developer-Guide
 
 ## Internals
-https://github.com/srotya/linea/wiki/Linea-Internals
+You can learn more about the internals here: https://github.com/srotya/linea/wiki/Linea-Internals
