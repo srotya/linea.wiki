@@ -14,18 +14,9 @@ Profiling and tuning is relatively straight forward with Linea due to it's light
 
 You can embed this in your own microservice providing it streaming capabilities without the overhead of complex integrations with existing frameworks.
 
-Or
-
-Something like Kafka Streams without the need for Kafka.
-
-Or
-
-To build your own Streaming system using this as building block.
-
 ### Origins
 
 Linea was conceived out of a series of evolutions of Tau / Wraith engines for Event Correlation, since the problem domain poses some scaling and optimization challenges for guaranteed stream processing systems. These requirements demand for stream processing framework that is easy to tune, easy to deploy and doesn't have a lot of moving parts or overhead.
-
 
 ### What's different?
 Even though the lineage of Linea's concepts are from existing frameworks, there are a few key differences:
